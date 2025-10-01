@@ -1,0 +1,26 @@
+#Services:-
+python -m venv venv
+
+source venv/Scripts/activate
+pip install -r requirements.txt 
+
+
+UserHome:-
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+
+BusinessAnalysis:-
+uvicorn main:app --reload --host 0.0.0.0 --port 2000
+
+Development:-
+uvicorn main:app --reload --host 0.0.0.0 --port 9000
+
+Functional:-
+
+uvicorn main:app --reload --host 0.0.0.0 --port 4000
+
+non-Functional:-
+
+uvicorn main:app --reload --host 0.0.0.0 --port 6888
+
+Validator:-
+uvicorn main:app --reload --host 0.0.0.0 --port 7000
